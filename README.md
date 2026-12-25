@@ -7,12 +7,7 @@
 Welcome to my Github page! I am Another1024.
 
 
-
-#### i`m trying:
-- Find more CVE
-- development some tools
-
-### Skill
+### Skill（Not Skills.md, Just Skills）
 - 0-day vulnerability hunt
 - Python, C, x86 assembly development
 - Mobile security, embedded security, network device security, boot security
